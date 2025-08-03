@@ -1,0 +1,58 @@
+<div class="container py-4">
+  <div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+      <div class="card shadow-sm">
+        <div class="card-header bg-success text-white">
+          <h5 class="mb-0">Mark Attendance</h5>
+        </div>
+        <div class="card-body">
+          <form (ngSubmit)="submit()">
+            <div class="mb-3">
+              <label for="laborId" class="form-label">Labor ID</label>
+              <input
+                type="number"
+                class="form-control"
+                id="laborId"
+                [(ngModel)]="form.laborId"
+                name="laborId"
+                required
+              />
+            </div>
+
+            <div class="mb-3">
+              <label for="date" class="form-label">Date</label>
+              <input
+                type="date"
+                class="form-control"
+                id="date"
+                [(ngModel)]="form.date"
+                name="date"
+                required
+              />
+            </div>
+
+            <div class="mb-3">
+              <label for="status" class="form-label">Status</label>
+              <select
+                class="form-select"
+                id="status"
+                [(ngModel)]="form.status"
+                name="status"
+                required
+              >
+                <option [ngValue]="true">Present</option>
+                <option [ngValue]="false">Absent</option>
+              </select>
+            </div>
+
+            <div class="d-grid">
+              <button type="submit" class="btn btn-success">
+                Submit Attendance
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,17 @@
+<div class="container py-4">
+  <h2 class="mb-4 text-xl font-semibold">Labor List</h2>
+  <a routerLink="/labors/add" class="btn btn-primary mb-3">Add Labor</a>
+  <table class="table table-bordered">
+    <thead class="thead-light">
+      <tr><th>Name</th><th>Phone</th><th>Wage</th><th>Actions</th></tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let labor of labors">
+        <td>{{ labor.name }}</td>
+        <td>{{ labor.phone }}</td>
+        <td>{{ labor.wage }}</td>
+        <td><button class="btn btn-danger btn-sm" (click)="delete(labor.id)">Delete</button></td>
+      </tr>
+    </tbody>
+  </table>
+</div>

@@ -1,0 +1,17 @@
+<div class="container mt-4">
+  <h4>Suppliers</h4>
+  <form (ngSubmit)="addSupplier()" class="mb-3">
+    <input class="form-control mb-2" [(ngModel)]="newSupplier.name" name="name" placeholder="Supplier Name" required>
+    <input class="form-control mb-2" [(ngModel)]="newSupplier.address" address="address" placeholder="Supplier address" required>
+    <input class="form-control mb-2" [(ngModel)]="newSupplier.phoneNumber" phoneNumber="phoneNumber" placeholder="Supplier phoneNumber" required>
+      
+    <button class="btn btn-success">Add Supplier</button>
+  </form>
+
+  <ul class="list-group">
+    <li class="list-group-item d-flex justify-content-between" *ngFor="let s of suppliers">
+      {{ s.name }} - {{ s.address }}- {{ s.phoneNumber }}
+      <button class="btn btn-sm btn-danger" (click)="deleteSupplier(s.id)">Delete</button>
+    </li>
+  </ul>
+</div>

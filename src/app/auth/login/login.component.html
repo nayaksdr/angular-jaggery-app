@@ -1,0 +1,10 @@
+<div class="container mt-5 col-md-4">
+  <h3>Login</h3>
+  <form (ngSubmit)="login()">
+        <input [(ngModel)]="model.username" placeholder="Username" class="form-control" required />
+        <input [(ngModel)]="model.password" placeholder="Password" type="password" class="form-control" required />
+    <button (click)="login()" class="btn btn-primary">Login</button>
+    <button class="btn btn-primary w-100">Login</button>
+  
+  </form>
+</div>

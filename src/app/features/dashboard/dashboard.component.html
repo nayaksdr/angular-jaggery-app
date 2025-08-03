@@ -1,0 +1,31 @@
+<div class="container mt-4">
+  <h3 class="mb-3 text-center">Jaggery Factory Dashboard</h3>
+
+  <div class="row">
+    <!-- Labor Status Doughnut Chart -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3 shadow-sm h-100">
+        <h5 class="text-center">Labor Status</h5>
+        <canvas baseChart
+                [data]="doughnutChartData"
+                [options]="chartOptions"
+                [type]="doughnutChartType"
+                class="chart">
+        </canvas>
+      </div>
+    </div>
+
+    <!-- Weekly Payments Line Chart -->
+    <div class="col-md-6 mb-4">
+      <div class="card p-3 shadow-sm h-100">
+        <h5 class="text-center">Weekly Payments</h5>
+        <canvas baseChart
+                [data]="lineChartData"
+                [options]="chartOptions"
+                [type]="lineChartType"
+                class="chart">
+        </canvas>
+      </div>
+    </div>
+  </div>
+</div>

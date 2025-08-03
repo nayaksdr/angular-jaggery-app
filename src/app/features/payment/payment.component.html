@@ -1,0 +1,56 @@
+<div class="container py-4">
+  <div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+      <div class="card shadow-sm">
+        <div class="card-header bg-primary text-white">
+          <h5 class="mb-0">Add Payment</h5>
+        </div>
+        <div class="card-body">
+          <form (ngSubmit)="submit()">
+            <div class="mb-3">
+              <label for="laborId" class="form-label">Labor ID</label>
+              <input
+                type="number"
+                id="laborId"
+                class="form-control"
+                [(ngModel)]="payment.laborId"
+                name="laborId"
+                required
+              />
+            </div>
+
+            <div class="mb-3">
+              <label for="amount" class="form-label">Amount</label>
+              <input
+                type="number"
+                id="amount"
+                class="form-control"
+                [(ngModel)]="payment.amount"
+                name="amount"
+                required
+              />
+            </div>
+
+            <div class="mb-3">
+              <label for="date" class="form-label">Date</label>
+              <input
+                type="date"
+                id="date"
+                class="form-control"
+                [(ngModel)]="payment.date"
+                name="date"
+                required
+              />
+            </div>
+
+            <div class="d-grid">
+              <button type="submit" class="btn btn-success">
+                Save Payment
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
